@@ -1,0 +1,6 @@
+{
+  "name": "CMRGHRHUB",
+  "description": "A simple HR and Attendance management app with staff dropdown, search/register, QR code scanning, lateness tracking, and admin dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
